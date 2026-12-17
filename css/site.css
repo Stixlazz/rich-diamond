@@ -1,0 +1,227 @@
+/* ===== Colours and fonts (same as the menu) ===== */
+:root {
+  --black: #000000;
+  --card: #0D0C09;
+  --gold: #D4AF37;
+  --gold-light: #F3DE9B;
+  --gold-dark: #A07C22;
+  --text: #EFE6D2;
+  --muted: #9C927E;
+  --line: #2A2417;
+  --script: "Great Vibes", cursive;
+  --body: "Jost", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--text);
+  font-family: var(--body);
+  line-height: 1.6;
+}
+
+/* Gold cursive headings */
+h1, h2 {
+  font-family: var(--script);
+  font-weight: 400;
+  background: linear-gradient(180deg, var(--gold-light), var(--gold) 55%, var(--gold-dark));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ===== Top bar ===== */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: rgba(0, 0, 0, 0.92);
+  border-bottom: 1px solid var(--gold-dark);
+}
+
+.brand img {
+  height: 44px;
+  width: auto;
+}
+
+.topbar nav a {
+  margin-left: 18px;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.topbar nav a:hover {
+  color: var(--gold-light);
+}
+
+/* ===== Hero ===== */
+.hero {
+  text-align: center;
+  padding: 48px 20px 56px;
+}
+
+.hero-logo {
+  display: block;
+  width: 200px;
+  max-width: 60%;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 11vw, 4.8rem);
+  line-height: 1.1;
+  margin: 16px 0 8px;
+}
+
+.tagline {
+  max-width: 30em;
+  margin: 0 auto 28px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+/* ===== Buttons ===== */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.btn-gold {
+  background: linear-gradient(180deg, var(--gold-light), var(--gold));
+  color: var(--black);
+}
+
+.btn-outline {
+  color: var(--gold-light);
+}
+
+.btn:hover {
+  filter: brightness(1.15);
+}
+
+/* ===== Sections ===== */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.block {
+  padding: 48px 0;
+  border-top: 1px solid var(--line);
+}
+
+.block h2 {
+  font-size: clamp(2.6rem, 8vw, 3.4rem);
+  text-align: center;
+  margin: 0 0 16px;
+}
+
+.block > p {
+  max-width: 34em;
+  margin: 0 auto 24px;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ===== Events ===== */
+.events {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.event {
+  padding: 20px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.event .day {
+  margin: 0;
+  color: var(--gold);
+  font-size: 0.9rem;
+}
+
+.event h3 {
+  margin: 4px 0 8px;
+  font-weight: 500;
+  font-size: 1.15rem;
+}
+
+.event p {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ===== Hours and location ===== */
+.visit {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+}
+
+.visit h3 {
+  margin: 0 0 12px;
+  font-weight: 500;
+  color: var(--gold-light);
+}
+
+.hours {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px 16px;
+  margin: 0;
+}
+
+.hours dd {
+  margin: 0;
+  text-align: right;
+  color: var(--gold-light);
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 32px 20px 40px;
+  border-top: 1px solid var(--line);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+footer p {
+  margin: 6px 0;
+}
+
+.age {
+  display: inline-block;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  padding: 6px 14px;
+  color: var(--text);
+}
