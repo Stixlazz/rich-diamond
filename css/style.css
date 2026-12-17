@@ -1,0 +1,214 @@
+/* ===== Colours and fonts in one place ===== */
+:root {
+  --black: #000000;
+  --gold: #D4AF37;
+  --gold-light: #F3DE9B;
+  --gold-dark: #A07C22;
+  --text: #EFE6D2;
+  --muted: #9C927E;
+  --line: #2A2417;
+  --script: "Great Vibes", cursive;
+  --body: "Jost", Arial, sans-serif;
+}
+
+/* ===== Whole page ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--text);
+  font-family: var(--body);
+  line-height: 1.5;
+}
+
+/* ===== Gold text effect for headings ===== */
+h1, h2 {
+  font-family: var(--script);
+  font-weight: 400;
+  background: linear-gradient(180deg, var(--gold-light), var(--gold) 55%, var(--gold-dark));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ===== Top section ===== */
+.hero {
+  text-align: center;
+  padding: 32px 20px 24px;
+}
+
+.logo {
+  width: 170px;
+  max-width: 60%;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  margin: 10px 0 4px;
+}
+
+.hero p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* ===== Search and section buttons ===== */
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--black);
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--gold-dark);
+}
+
+#search {
+  width: 100%;
+  padding: 10px 16px;
+  font: inherit;
+  color: var(--text);
+  background: #111;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+#search:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+/* ===== Menu ===== */
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 20px 24px;
+}
+
+.menu-section h2 {
+  font-size: 2.4rem;
+  margin: 28px 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--gold-dark);
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px dotted var(--line);
+}
+
+.item h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.desc {
+  margin: 2px 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.price {
+  color: var(--gold-light);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ===== Bottom of page ===== */
+footer {
+  text-align: center;
+  padding: 24px 20px 40px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.age {
+  display: inline-block;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  padding: 6px 14px;
+  color: var(--text);
+}
+/* ===== Step 4: sizes and two-price sections ===== */
+.size {
+  margin-left: 8px;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.col-labels,
+.prices {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.col-labels span,
+.prices span {
+  width: 70px;
+  text-align: right;
+}
+
+.col-labels {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.prices {
+  flex-shrink: 0;
+  color: var(--gold-light);
+  font-weight: 500;
+}
+/* ===== Step 5: section buttons and search ===== */
+
+/* Make "hidden" always win, even on elements we set to display: flex */
+[hidden] {
+  display: none !important;
+}
+
+/* Smooth jump to sections, and stop headings hiding under the sticky bar */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 130px;
+}
+
+#sections {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+#sections::-webkit-scrollbar {
+  display: none;
+}
+
+#sections a {
+  flex-shrink: 0;
+  padding: 6px 14px;
+  border: 1px solid var(--gold-dark);
+  border-radius: 999px;
+  color: var(--gold-light);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+#sections a:hover,
+#sections a:focus {
+  background: var(--gold-dark);
+  color: var(--black);
+}
+
+.no-results {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--muted);
+}

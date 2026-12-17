@@ -5,16 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rich Diamond Lounge – Drinks Menu</title>
   <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 </head>
 <body>
 
+  <!-- Top of the page: logo and title -->
   <header class="hero">
     <img class="logo" src="images/logo.jpeg" alt="Rich Diamond Lounge">
     <h1>The Drinks List</h1>
     <p>Browse below and order with your host.</p>
   </header>
 
-  <main id="menu"></main>
+  <!-- Search bar and section buttons (stays at the top when scrolling) -->
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Search drinks, e.g. Hennessy">
+    <nav id="sections"></nav>
+  </div>
+
+  <!-- The menu -->
+  <main id="menu">
+
+    <!-- One section written by hand. In Step 4, JavaScript builds these for us. -->
+     <p id="no-results" class="no-results" hidden></p>
+     
+
+  </main>
+
+  <!-- Bottom of the page -->
+  <footer>
+    <p class="age">Strictly 18+. No sale of alcohol to persons under 18.</p>
+    <p>Please drink responsibly. Don’t drink and drive.</p>
+  </footer>
 
   <script src="js/menu-data.js"></script>
   <script src="js/app.js"></script>
