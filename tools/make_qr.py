@@ -3,7 +3,7 @@ import qrcode
 from PIL import Image, ImageDraw, ImageFont
 
 # ===== Settings =====
-MENU_URL = "https://stixlazz.github.io/rich-diamond/"
+MENU_URL = "https://stixlazz.github.io/rich-diamond/menu/"
 GOLD = (212, 175, 55)
 LIGHT = (200, 190, 165)
 
