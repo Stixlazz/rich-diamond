@@ -24,6 +24,7 @@ qr_img.save("qr/menu-qr.png")
 print("Saved qr/menu-qr.png")
 
 
+
 # ===== 2. Make the table card =====
 def load_font(path, size):
     try:
